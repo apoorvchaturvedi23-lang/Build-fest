@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mi-bg: #080F1D;
+  --mi-sidebar: #0B1424;
+  --mi-card: #111C2E;
+  --mi-elevated: #16243A;
+  --mi-hover: #1C2B40;
+  --mi-border: #24364B;
+  --mi-cyan: #22D3EE;
+  --mi-teal: #06B6D4;
+  --mi-emerald: #34D399;
+  --mi-amber: #FBBF24;
+  --mi-coral: #FB7185;
+  --mi-violet: #A78BFA;
+  --mi-text: #F1F5F9;
+  --mi-secondary: #94A3B8;
+  --mi-muted: #64748B;
+  --mi-radius-sm: 0.5rem;
+  --mi-radius-md: 0.75rem;
+  --mi-radius-lg: 1rem;
+  --mi-shadow-card: 0 4px 20px rgba(4, 9, 20, 0.45);
+  --mi-shadow-elevated: 0 12px 32px rgba(4, 9, 20, 0.65);
+}
+
+@layer base {
+  body {
+    background-color: var(--mi-bg);
+    color: var(--mi-text);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.cmd-panel {
+  background-color: var(--mi-card);
+  border: 1px solid var(--mi-border);
+  box-shadow: var(--mi-shadow-card);
+}
+
+.cmd-panel-elevated {
+  background-color: var(--mi-elevated);
+  border: 1px solid var(--mi-border);
+  box-shadow: var(--mi-shadow-elevated);
+}
+
+.cmd-panel-subtle {
+  background-color: var(--mi-sidebar);
+  border: 1px solid var(--mi-border);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #080F1D;
+}
+::-webkit-scrollbar-thumb {
+  background: #24364B;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334E6C;
+}
+
+/* Leaflet Midnight Intelligence theme */
+.leaflet-container {
+  background: #080F1D !important;
+  font-family: "Inter", sans-serif !important;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #16243A !important;
+  color: #F1F5F9 !important;
+  border: 1px solid #24364B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
